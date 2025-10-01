@@ -1,0 +1,3 @@
+Siswa 1 memiliki saldo Rp150000
+Siswa 2 memiliki saldo Rp130000
+Siswa 3 memiliki saldo Rp180000
